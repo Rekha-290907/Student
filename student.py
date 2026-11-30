@@ -4,7 +4,8 @@ def get_student_details(name, usn, college, city):
         "name": name,
         "usn": usn,
         "college": college,
-        "city": city
+        "city": city,
+        "email": email
     }
 
 if __name__ == "__main__":
@@ -12,4 +13,5 @@ if __name__ == "__main__":
     usn = input("Enter USN: ")
     college = input("Enter College: ")
     city = input("Enter City: ")
-    print(get_student_details(name, usn, college, city))
+    email = input("Enter Email: ")
+    print(get_student_details(name, usn, college, city, email))

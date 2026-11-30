@@ -6,3 +6,4 @@ def test_student_details():
     assert result["usn"] == "1RV21CS001"
     assert result["college"] == "RVCE"
     assert result["city"] == "Bengaluru"
+    assert result["email"] == "rahul@example.com"
