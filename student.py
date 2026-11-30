@@ -1,17 +1,12 @@
+import sys
 
-def get_student_details(name, usn, college, city):
-    return {
-        "name": name,
-        "usn": usn,
-        "college": college,
-        "city": city,
-        "email": email
-    }
+def get_student_details(name, usn, college, city, email):
+    return f"{name} {usn} {college} {city} {email}"
 
 if __name__ == "__main__":
-    name = input("Enter Name: ")
-    usn = input("Enter USN: ")
-    college = input("Enter College: ")
-    city = input("Enter City: ")
-    email = input("Enter Email: ")
+    name = sys.argv[1]
+    usn = sys.argv[2]
+    college = sys.argv[3]
+    city = sys.argv[4]
+    email = sys.argv[5]
     print(get_student_details(name, usn, college, city, email))
